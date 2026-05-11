@@ -3,7 +3,7 @@
   "private": false,
   "version": "0.1.0",
   "type": "module",
-  "description": "Mini cyber-awareness range for networks, passwords, phishing logs, and simple risk scoring.",
+  "description": "Mini ambiente de conscientizacao em redes, senhas, phishing, logs e analise de risco.",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
